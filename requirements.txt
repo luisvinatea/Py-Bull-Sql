@@ -24,7 +24,7 @@ tqdm==4.66.5
 pytz==2025.2
 
 # Web scraping e requisições (se usado em alguns scripts)
-requests==2.32.4
+requests==2.33.0
 beautifulsoup4==4.13.4
 
 # Automação Excel (se usado com xlwings)
